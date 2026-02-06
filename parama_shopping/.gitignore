@@ -1,0 +1,130 @@
+# ================================
+# ParamaShop - .gitignore
+# ================================
+
+# --------------------------------
+# Environment Variables & Secrets
+# --------------------------------
+.env
+.env.*
+.env.local
+.env.development
+.env.production
+!.env.example
+
+# --------------------------------
+# Python / Flask Backend
+# --------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+.eggs/
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+sdist/
+var/
+wheels/
+.installed.cfg
+
+# Virtual Environments
+.venv/
+.venv*/
+venv/
+venv_new/
+venv2/
+env/
+ENV/
+.uv/
+
+# Flask / SQLAlchemy
+instance/
+*.db
+*.sqlite
+*.sqlite3
+
+# --------------------------------
+# Node.js / Next.js Frontend
+# --------------------------------
+node_modules/
+.next/
+out/
+dist/
+.nuxt/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# --------------------------------
+# Security Keys (CRITICAL)
+# --------------------------------
+backend/security/keys/
+security/keys/
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+!*.pem.example
+!*.key.example
+
+# Local HTTPS certs
+parama_shopping/frontend/certs/
+frontend/certs/
+certs/
+
+# --------------------------------
+# Logs & Debug
+# --------------------------------
+*.log
+logs/
+debug.log
+error.log
+
+# --------------------------------
+# Testing & Coverage
+# --------------------------------
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache/
+.pytest_cache/
+coverage.xml
+*.cover
+
+# --------------------------------
+# OS Generated Files
+# --------------------------------
+.DS_Store
+.DS_Store?
+Thumbs.db
+ehthumbs.db
+desktop.ini
+._*
+
+# --------------------------------
+# IDE & Editors
+# --------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+
+# --------------------------------
+# Misc
+# --------------------------------
+*.bak
+*.backup
+tmp/
+temp/
+.temp/
